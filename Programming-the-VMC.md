@@ -4,7 +4,7 @@
 
 Vendiverse is an open-source vending machine controller project. This project provides both hardware and software in an open-source manner so that anyone can change both hardware and software to meet its requirements.
 
-If you have completed steps in [Making a Vendiverse VMC Board](making-the-vmc.md) or if you have obtained a Vendiverse VMC board, you can start programming Vendiverse VMC Board.
+If you have completed steps in [Making a Vendiverse VMC Board](Assembling-the-VMC.md) or if you have obtained a Vendiverse VMC board, you can start programming Vendiverse VMC Board.
 
 ## Programming Orange PI Zero
 
@@ -40,7 +40,7 @@ Also, you may need to format your micro-sd card. You can use SDFormatter to prop
 
 After formatting micro-sd card, open up Win32DiskImager and select the image file you have downloaded and extracted, select the drive of inserted micro-sd card and click "Write".
 
-[![](http://eliverse.com/wiki/images/8/86/Win32diskimager_screenshot.png)](http://eliverse.com/wiki/index.php?title=File:Win32diskimager_screenshot.png)
+![](images/Win32diskimager_screenshot.png)
 
 Win32DiskImager Screenshot
 
@@ -56,7 +56,7 @@ If you see yellow led lit on OPZ (close to micro-sd card slot facing top side), 
 
 Although OPZ has a built-in wifi, it is not configured to connect to any access point in the beginning. Thus, you need to connect OPZ to a network switch or use the ethernet port on your modem/router and establish a wired network. OPZ is configured to obtain an IP address from the network. To access OPZ, you need the IP address of the OPZ that DHCP server on your router/modem has assigned. You can use management interface of your modem/router to see IP address of OPZ. Check for "orangepizero" as the host name on the list of ip addresses assigned.
 
-[![](http://eliverse.com/wiki/images/e/ed/Orange_pi_zero_dhcp.png)](http://eliverse.com/wiki/index.php?title=File:Orange_pi_zero_dhcp.png)
+![](images/Orange_pi_zero_dhcp.png)
 
 Finding IP Address Assigned by Modem/Router DHCP
 
@@ -66,7 +66,7 @@ If you have downloaded Armbian Fresh Image,**root**password is**1234**. After yo
 
 If you have downloaded Vendiverse Image,**root**password is**r1o2o3t4**. Vendiverse application will be already started and running on the background when you power-up OPZ using Vendiverse Image.
 
-[![](http://eliverse.com/wiki/images/thumb/b/ba/Orange_pi_zero_login.png/600px-Orange_pi_zero_login.png)](http://eliverse.com/wiki/index.php?title=File:Orange_pi_zero_login.png)
+![](images/Orange_pi_zero_login.png)
 
 SSH Terminal Access to OPZ Using Putty
 
@@ -84,7 +84,7 @@ If you want to run Vendiverse application, you need type command below:
 
 If you have attached an Character LCD Screen to Vendiverse VMC Board and completed the steps above without any errors, you should be seeing IDLE screen of Vendiverse below:
 
-[![](http://eliverse.com/wiki/images/thumb/d/db/Vendiverse_idle_screen.jpg/600px-Vendiverse_idle_screen.jpg)](http://eliverse.com/wiki/index.php?title=File:Vendiverse_idle_screen.jpg)
+![](images/Vendiverse_idle_screen.jpg)
 
 Vendiverse Idle Screen
 
@@ -138,7 +138,7 @@ Once you have completed all the steps above, connect to OPZ as described in Conn
 
 This command will scan the I2C TWI-0 bus and shows the occupied addresses on the bus. You should see an address list that looks like below:
 
-[![](http://eliverse.com/wiki/images/6/64/Vendiverse_i2c_bus_0.png)](http://eliverse.com/wiki/index.php?title=File:Vendiverse_i2c_bus_0.png)
+![](images/Vendiverse_i2c_bus_0.png)
 
 I2C TWI-0 Bus Addresses of Modules
 
@@ -163,7 +163,7 @@ To register DS1307 Real Time Clock as hardware clock, issue the command below:
 
 Now, you should be able to see the module as a new device on /dev/rtc1 when you list devices like below:
 
-[![](http://eliverse.com/wiki/images/6/6f/Vendiverse_rtc_device.png)](http://eliverse.com/wiki/index.php?title=File:Vendiverse_rtc_device.png)
+![](images/Vendiverse_rtc_device.png)
 
 Registering RTC Module as New Device
 
@@ -183,7 +183,7 @@ To display date of RTC Module, issue the command below:
 
 Below you can find a screenshot of changing the system date and then writing system date to RTC Module and reading the date from RTC Module to make sure it is set.
 
-[![](http://eliverse.com/wiki/images/c/c6/Vendiverse_changing_rtc_date.png)](http://eliverse.com/wiki/index.php?title=File:Vendiverse_changing_rtc_date.png)
+![](images/Vendiverse_changing_rtc_date.png)
 
 Changing System Date and Writing System Date to RTC Module
 
@@ -197,13 +197,13 @@ In order check the attached keypad, you can use python library that resides in /
 
 If IO Module ise connected and running, you will see an output like the image below:
 
-[![](http://eliverse.com/wiki/images/d/d2/Vendiverse_keypad_library.png)](http://eliverse.com/wiki/index.php?title=File:Vendiverse_keypad_library.png)
+![](images/Vendiverse_keypad_library.png)
 
 Vendiverse Keypad Library Test Output
 
 If there is no keypress, module will answers with "-". Otherwise, it will output the corresponding key. If the output differs from the keypad button you press, try changing rows and columns on 8 PIN keypad connector. (J-KEYPAD) Some keypads have different pin output for rows and columns so you need to find the correct order of pins. J-KEYPAD pins will have a layout starting from left to right: R1-R2-R3-R4-C1-C2-C3-C4 (R for rows, C for columns)
 
-[![](http://eliverse.com/wiki/images/thumb/4/4c/Vendiverse_keypad_action.jpg/600px-Vendiverse_keypad_action.jpg)](http://eliverse.com/wiki/index.php?title=File:Vendiverse_keypad_action.jpg)
+![](images/Vendiverse_keypad_action.jpg)
 
 Vendiverse Generic 4x4 Keypad In Action
 
@@ -217,7 +217,7 @@ To test button, you can issue command from the terminal just like testing the ke
 
 After issuing command, press the administrative menu button and you should be seeing 'Z' as input on the screen.
 
-[![](http://eliverse.com/wiki/images/thumb/b/b8/Vendiverse_admin_button.jpg/600px-Vendiverse_admin_button.jpg)](http://eliverse.com/wiki/index.php?title=File:Vendiverse_admin_button.jpg)
+![](images/Vendiverse_admin_button.jpg)
 
 Vendiverse VMC Administrative Menu Button
 
@@ -225,7 +225,7 @@ Vendiverse VMC Administrative Menu Button
 
 Vendiverse VMC Board has 4 status LEDs available for general purpose use. You can assign error or status codes to these LEDs for debugging purposes. For example, if there is a problem with payment devices, you can blink error led (red) two times. If IO module is running, you can blink green or blue led as a heart beat of the system. It is all up to you on how to use these LEDs. There is no default action defined for these leds in Vendiverse application.
 
-[![](http://eliverse.com/wiki/images/thumb/6/64/Vendiverse_status_led.jpg/600px-Vendiverse_status_led.jpg)](http://eliverse.com/wiki/index.php?title=File:Vendiverse_status_led.jpg)
+![](images/Vendiverse_status_led.jpg)
 
 Vendiverse VMC Board Status LEDs
 
@@ -239,7 +239,7 @@ LEDs are controlled by IO Module which is located on I2C TWI-0 Bus on address 0x
 
 Vendiverse VMC Board has 4 general purpose relays. Relays can switch 220V AC or other DC sources. If you have ordered an Vendiverse VMC Board rather than building your own, you will have 4 relays with 5V Coils and 250V 10A AC output. These relays are controlled by Environment module. You can use these relays to switch cooler fan or compressors, interior lights. Vendiverse Application currently uses 2 relays for controlling cooler compressor and cooler fan. One relay is used to control 24V power source (MDB Payment devices uses 24-35V VDC power source and they are powered up after OPZ successfully boots.) There is one auxillary relay that you can use to switch anything according to your needs.
 
-[![](http://eliverse.com/wiki/images/thumb/c/c2/Vendiverse_relays.jpg/600px-Vendiverse_relays.jpg)](http://eliverse.com/wiki/index.php?title=File:Vendiverse_relays.jpg)
+![](images/Vendiverse_relays.jpg)
 
 Vendiverse VMC Board General Purpose Relays
 
@@ -247,7 +247,7 @@ As mentioned above, relays are controlled by Environment module. Environment mod
 
 `i2cset -y 0 0x11**0x83**`
 
-[![](http://eliverse.com/wiki/images/6/6b/Vendiverse_controlling_relays.png)](http://eliverse.com/wiki/index.php?title=File:Vendiverse_controlling_relays.png)
+![](images/Vendiverse_controlling_relays.png)
 
 Vendiverse Controlling Relays
 
@@ -259,13 +259,13 @@ First three numbers are assigned for controlling LED stripes for interior lighti
 
 Vendiverse VMC Board has two temperature sensor ports. These ports are configured to work with digital temperature sensor**DHT-11**. DHT-11 sensor not only measures temperature, it also measures humidity. Also, it has a long life and good accuracy that do not need calibration. You can place two sensors wherever you want inside the vending cabin and measure the temperature of two different points. Vendiverse Application supports setting maximum and minimum temperature levels of different spots and if configured, it can calculate the mean temperature of two sensors and start or stop the cooler or fans based on these minimum and maximum values. Below, you can find the ports for two temperature sensors on Vendiverse VMC Board.
 
-[![](http://eliverse.com/wiki/images/thumb/b/b4/Vendiverse_temperature_port.jpg/600px-Vendiverse_temperature_port.jpg)](http://eliverse.com/wiki/index.php?title=File:Vendiverse_temperature_port.jpg)
+![](images/Vendiverse_temperature_port.jpg)
 
 Vendiverse VMC Board Temperature (DHT-11) Ports
 
 Below you can find correct pin-out of DHT-11 sensors. If you want to place sensors in a distant place, you can use CAT-5 or CAT-6 twisted network cables for extension. Over CAT-5 and CAT-6 cables, VMC Board and DHT-11 sensors can reliably communicate up to 3 meters.
 
-[![](http://eliverse.com/wiki/images/thumb/5/51/Vendiverse_temperature_pinout.jpg/600px-Vendiverse_temperature_pinout.jpg)](http://eliverse.com/wiki/index.php?title=File:Vendiverse_temperature_pinout.jpg)
+![](images/Vendiverse_temperature_pinout.jpg)
 
 VMC Board DHT-11 Pin-out
 
@@ -273,7 +273,7 @@ Once you have connected DHT-11 sensors to VMC Board, you can read the values by 
 
 `i2cget -y 0 0x11`
 
-[![](http://eliverse.com/wiki/images/1/16/Vendiverse_temperature_read.png)](http://eliverse.com/wiki/index.php?title=File:Vendiverse_temperature_read.png)
+![](images/Vendiverse_temperature_read.png)
 
 Reading Temperature Using Command Line
 
@@ -287,17 +287,15 @@ To check if MDB Module is working correctly, issue the command below to communic
 
 `screen /dev/ttyS1`
 
-[![](http://eliverse.com/wiki/images/f/f8/Vendiverse_mdb_screen.png)](http://eliverse.com/wiki/index.php?title=File:Vendiverse_mdb_screen.png)
+![](images/Vendiverse_mdb_screen.png)
 
 Using Screen Command to Access MDB Module
 
 This will open up a screen session (for more info about**screen**command, check linux manuals) that connects to /dev/ttyS1 serial communication device. MDB AVR will echo what you type. In order to start MDB protocol, you need to enter '-'. Once MDB AVR receives this command, it will start identifying and configuring connected MDB Payment Devices. During initialization of MDB Devices, it will print human readable information about found payment devices. You can check[Vendiverse MDB Module](mdb-module.md) for more on these responses and what they mean. For a quick overview, here are the responses that you will get when no MDB payment device is connected.
 
-[![](http://eliverse.com/wiki/images/0/0a/Vendiverse_mdb_response.png)](http://eliverse.com/wiki/index.php?title=File:Vendiverse_mdb_response.png)
+![](images/Vendiverse_mdb_response.png)
 
 MDB Module Serial Response
-
-
 
 Response from MDB Module
 
@@ -316,7 +314,7 @@ Product sensor senses product drop and makes sure the selected item/product is d
 
 Product sensor port is connected to IO module and you can find description of pins below. Product sensor is active-high, meaning that if a product drop is sensed, it should pull the signal pin high (5V), otherwise, it should stay low (grounded).
 
-[![](http://eliverse.com/wiki/images/thumb/2/2c/Vendiverse_product_sensor_port.jpg/600px-Vendiverse_product_sensor_port.jpg)](http://eliverse.com/wiki/index.php?title=File:Vendiverse_product_sensor_port.jpg)
+![](images/Vendiverse_product_sensor_port.jpg)
 
 Vendiverse VMC Board Product Sensor Port
 

@@ -93,7 +93,7 @@ Vendiverse VMC PCB is a double layer (top & bottom) PCB board that you can also 
 
 PCB board is fully compatible with the Electronic Modules and Electronic Components listed above.
 
-[![](http://eliverse.com/wiki/images/thumb/4/44/Vendiverse_pcb.jpg/600px-Vendiverse_pcb.jpg)](http://eliverse.com/wiki/index.php?title=File:Vendiverse_pcb.jpg)
+![](images/Vendiverse_pcb.jpg)
 
 Image 1A
 
@@ -103,17 +103,17 @@ Once you have all necessary modules, components and PCB, it is quite easy to do 
 
 It is also worth noting that you should**not**solder AVRs directly. If you want to customize the software of AVRs, you will need to pull the AVRs out and reprogram several times. If you solder AVRs, you will not be able to reprogram them. So, using a compatible 28Pin DIP socket for AVRs is the best approach. Whenever you need to reprogram or change AVRs, you can easily pull them out of their sockets and plug again after reprogramming.
 
-[![](http://eliverse.com/wiki/images/thumb/7/75/Vendiverse_avr_socket.jpg/600px-Vendiverse_avr_socket.jpg)](http://eliverse.com/wiki/index.php?title=File:Vendiverse_avr_socket.jpg)
+![](images/Vendiverse_avr_socket.jpg)
 
 Using Sockets for AVR
 
 After completing assembly, Vendiverse VMC Board should be looking like similar to this:
 
-[![](http://eliverse.com/wiki/images/thumb/2/2b/Vendiverse_assembly_1.jpg/600px-Vendiverse_assembly_1.jpg)](http://eliverse.com/wiki/index.php?title=File:Vendiverse_assembly_1.jpg)
+![](images/Vendiverse_assembly_1.jpg)
 
 Vendiverse VMC Assembled - Top
 
-[![](http://eliverse.com/wiki/images/thumb/1/1f/Vendiverse_assembly_2.jpg/600px-Vendiverse_assembly_2.jpg)](http://eliverse.com/wiki/index.php?title=File:Vendiverse_assembly_2.jpg)
+![](images/Vendiverse_assembly_2.jpg)
 
 Vendiverse VMC Assembled - Perspective
 
@@ -121,23 +121,23 @@ Vendiverse VMC Assembled - Perspective
 
 Once you have completed assembly of the board, you are now ready to place Orange PI Zero on your board. The best practice is using a PCB Spacer Bolt with height from 15mm to 20mm. This spacing will make sure that Orange PI Zero can dissipate the heat generated and stay cooled during its lifetime. Holes on VMC PCB will fit exactly to the holes on Orange PI Zero. Tighten enough and fix the position. You can use plastic or metal PCB distancers however plastic is recommended since it is conductive and any noisy signal on the board will not pass to OPZ, which is contains quite delicate electronic components.
 
-[![](http://eliverse.com/wiki/images/thumb/9/9a/Vendiverse_opz_distancer.jpg/600px-Vendiverse_opz_distancer.jpg)](http://eliverse.com/wiki/index.php?title=File:Vendiverse_opz_distancer.jpg)
+![](images/Vendiverse_opz_distancer.jpg)
 
 OPZ Distancers
 
-[![](http://eliverse.com/wiki/images/thumb/b/b4/Vendiverse_opz_attached.jpg/600px-Vendiverse_opz_attached.jpg)](http://eliverse.com/wiki/index.php?title=File:Vendiverse_opz_attached.jpg)
+![](images/Vendiverse_opz_attached.jpg)
 
 Placing OPZ
 
 After fixing Orange PI Zero, you should connect it to VMC Board using 2x13 PIN IDC Header cable. If you are not going to use Audio/Video output of Orange PI Zero (TFT optional screen), you do not need to connect 1x13 PIN on OPZ to VMC Board.
 
-[![](http://eliverse.com/wiki/images/thumb/3/3d/Vendiverse_opz_cabling.jpg/600px-Vendiverse_opz_cabling.jpg)](http://eliverse.com/wiki/index.php?title=File:Vendiverse_opz_cabling.jpg)
+![](images/Vendiverse_opz_cabling.jpg)
 
 Connecting OPZ
 
 **When you buy a new Orange PI Zero, it will come with 2x13 PINS unsoldered. You need to solder 2x13 PIN Header on OPZ in order to connect IDC cable.**
 
-[![](http://eliverse.com/wiki/images/thumb/b/bc/Vendiverse_opz_pins.jpg/600px-Vendiverse_opz_pins.jpg)](http://eliverse.com/wiki/index.php?title=File:Vendiverse_opz_pins.jpg)
+![](images/Vendiverse_opz_pins.jpg)
 
 Soldering PIN Headers on OPZ 2x13 Port
 
@@ -145,21 +145,21 @@ Soldering PIN Headers on OPZ 2x13 Port
 
 RTC (Real Time Clock) module is a necessity for Vendiverse to function properly. Orange PI Zero is a SoC (System on Chip) mikro pc and it does not have real time clock. When you shutdown OPZ, it will store last date on file and when you power it up, it will continue on saved time, no matter how long it has been stayed shutdown. In order to continue ticking the clock, Vendiverse needs a Real Time Clock module. The best practive is using DS1307 Real Time Clock module. You can easily find DS1307 Real Time Clock module from electronic hobby stores or you can order it online using the link above.
 
-[![](http://eliverse.com/wiki/images/thumb/5/5a/Vendiverse_rtc.jpg/400px-Vendiverse_rtc.jpg)](http://eliverse.com/wiki/index.php?title=File:Vendiverse_rtc.jpg)
+![](images/Vendiverse_rtc.jpg)
 
 DS1307 RTC Module
 
-[![](http://eliverse.com/wiki/images/thumb/a/ab/Vendiverse_rtc_pins.jpg/400px-Vendiverse_rtc_pins.jpg)](http://eliverse.com/wiki/index.php?title=File:Vendiverse_rtc_pins.jpg)
+![](images/Vendiverse_rtc_pins.jpg)
 
 Soldering Female Header on RTC Module
 
 Vendiverse VMC Board is designed to fit exactly for DS1307 RTC Module. First, you need to solder female pin header on the RTC module in order to connect it to VMC board. Holes on VMC PCB fits exactly on the holes on DS1307 RTC Module. After soldering the header, you can easily place RTC Module on the board. It is recommended that you use 8mm Plastic PCB Distancers for RTC Module. If you use a longer distancer, pin headers might fall short to connect to pins on VMC Board. Also, longer distancers will raise RTC module to a level that might block Micro-SD slot of Orange PI Zero and whenever you need to take out Micro-SD, you might as well need to take out RTC Module. So, it is highl recommended that you use 8mm Plastic PCB distancers.
 
-[![](http://eliverse.com/wiki/images/thumb/7/7f/Vendiverse_rtc_distancer.jpg/600px-Vendiverse_rtc_distancer.jpg)](http://eliverse.com/wiki/index.php?title=File:Vendiverse_rtc_distancer.jpg)
+![](images/Vendiverse_rtc_distancer.jpg)
 
 PCB Distancers for RTC Module
 
-[![](http://eliverse.com/wiki/images/thumb/f/f4/Vendiverse_rtc_placing.jpg/600px-Vendiverse_rtc_placing.jpg)](http://eliverse.com/wiki/index.php?title=File:Vendiverse_rtc_placing.jpg)
+![](images/Vendiverse_rtc_placing.jpg)
 
 Placing RTC Module
 
@@ -167,7 +167,7 @@ Placing RTC Module
 
 Vendiverse uses LM2596 based DC-DC Converter for power input. Vendiverse AVRs might use a voltage input ranging from 3.3V to 7V, however, Orange PI Zero is quite delicate and will power up below 4.5V and might get damaged over 5.5V. In order to prevent malfunctioning deriving from power input, Vendiverse VMC Board uses a power module to convert input to 5.0V. DC-DC Buck Converter module is a quite common module and it can be obtained from electronic hobby stores or can be ordered online using the link given above.
 
-[![](http://eliverse.com/wiki/images/thumb/9/9b/Eliverse_power_module.jpg/400px-Eliverse_power_module.jpg)](http://eliverse.com/wiki/index.php?title=File:Eliverse_power_module.jpg)
+![](images/Eliverse_power_module.jpg)
 
 DC-DC Converter Power Module
 
@@ -175,17 +175,17 @@ Power module input can range from 6V to 35V and it will reliably deliever 5V to 
 
 Power module comes without the pins soldered. In order to place it on Vendiverse VMC Board, you need solder single male header pins on IN+, IN-, OUT+ and OUT- ports. You directly solder it to board or you can solder female pins on Vendiverse VMC Board that exactly fits male pins on power module.
 
-[![](http://eliverse.com/wiki/images/thumb/8/86/Eliverse_power_pins.jpg/600px-Eliverse_power_pins.jpg)](http://eliverse.com/wiki/index.php?title=File:Eliverse_power_pins.jpg)
+![](images/Eliverse_power_pins.jpg)
 
 Female pins on VMC Board for Power Module
 
-[![](http://eliverse.com/wiki/images/thumb/b/b9/Eliverse_power_placed.jpg/600px-Eliverse_power_placed.jpg)](http://eliverse.com/wiki/index.php?title=File:Eliverse_power_placed.jpg)
+![](images/Eliverse_power_placed.jpg)
 
 Placing Power Module on VMC Board
 
 **It is quite important that before you place power module on Vendiverse VMC Board, make sure you fix the output voltage to 5V using the trimmer on the module. You can connect 12V power supply to input ports accordingly and use a voltmeter/multimeter to adjust the output to 5V. If you connect power module without adjusting the output, you will surely damage all components on the VMC board.**
 
-[![](http://eliverse.com/wiki/images/thumb/f/f9/Eliverse_power_config.jpg/600px-Eliverse_power_config.jpg)](http://eliverse.com/wiki/index.php?title=File:Eliverse_power_config.jpg)
+![](images/Eliverse_power_config.jpg)
 
 Adjusting output voltage of Power Module
 
@@ -193,4 +193,4 @@ Adjusting output voltage of Power Module
 
 After you have successfully placed all modules and electronic components on Vendiverse VMC Board, it should look like the picture below. Now you can proceed to[Programming Vendiverse VMC Board](http://eliverse.com/wiki/index.php?title=Programming_Vendiverse_VMC_Board "Programming Vendiverse VMC Board").
 
-[![](http://eliverse.com/wiki/images/thumb/e/ef/Vendiverse_assembled.jpg/600px-Vendiverse_assembled.jpg)](http://eliverse.com/wiki/index.php?title=File:Vendiverse_assembled.jpg)
+![](images/Vendiverse_assembled.jpg)

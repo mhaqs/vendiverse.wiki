@@ -6,11 +6,11 @@ Below you can find Arduino INO file to upload to an Atmega328 AVR. Please make s
 
 MDB Module Software
 
-| File                | Remarks                                 | Download Link |
-| ------------------- | --------------------------------------- | ------------- |
-| MDB.HEX             | Compiled MDB Project File               |               |
-| MDB.INO             | Arduino Project File for MDB Controller |               |
-| SoftwareSerial9.cpp | Software Serial C++ Library             |               |
-| SoftwareSerial9.h   | Software Serial C++ Library Header File |               |
+| File                | Remarks                                 | Download Link                                                                                          |
+| ------------------- | --------------------------------------- | ------------------------------------------------------------------------------------------------------ |
+| MDB.HEX             | Compiled MDB Project File               | [MDB.HEX](https://raw.githubusercontent.com/mhaqs/vendiverse/master/MDB/MDB.hex)                       |
+| MDB.INO             | Arduino Project File for MDB Controller | [MDB.INO](https://raw.githubusercontent.com/mhaqs/vendiverse/master/MDB/MDB.ino)                       |
+| SoftwareSerial9.cpp | Software Serial C++ Library             | [SoftwareSerial9.cpp](https://raw.githubusercontent.com/mhaqs/vendiverse/master/MDB/SoftwareSerial9.h) |
+| SoftwareSerial9.h   | Software Serial C++ Library Header File | [SoftwareSeiral9.h](https://raw.githubusercontent.com/mhaqs/vendiverse/master/MDB/SoftwareSerial9.h)   |
 
 Current version of MDB Controller supports bill validator and coin acceptor (Tested with MEI Coin acceptor and Bill Validator). Cashless payment will be available once tested with a device. (Waiting for a Nayax Cashless Payment Device to be delievered)
