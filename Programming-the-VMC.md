@@ -4,7 +4,7 @@
 
 Vendiverse is an open-source vending machine controller project. This project provides both hardware and software in an open-source manner so that anyone can change both hardware and software to meet its requirements.
 
-If you have completed steps in [Making a Vendiverse VMC Board](Assembling-the-VMC.md) or if you have obtained a Vendiverse VMC board, you can start programming Vendiverse VMC Board.
+If you have completed steps in [Making a Vendiverse VMC Board](https://github.com/mhaqs/vendiverse/wiki/Assembling-the-VMC) or if you have obtained a Vendiverse VMC board, you can start programming Vendiverse VMC Board.
 
 ## Programming Orange PI Zero
 

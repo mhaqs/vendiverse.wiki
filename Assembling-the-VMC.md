@@ -87,7 +87,7 @@ Optional Connectors and Cables
 
 If you have access to a PCB producer, you can download the schematic of Vendiverse VMC Printed Circuit Board and send the Gerber / Excellon files included in schematic folder to a PCB producer and order your PCBs. If you are not able to find a PCB producer online or in your city, you may also order PCB from Eliverse Market Place.
 
-**[Download Vendiverse PCB Gerber/Excellon Files](http://eliverse.com/downloads/vendiverse/hardware/Vendiverse-VMC-CADCAM.rar)**
+**[Download Vendiverse PCB Gerber/Excellon Files](files/Vendiverse-VMC-CADCAM.rar)**
 
 Vendiverse VMC PCB is a double layer (top & bottom) PCB board that you can also easily produce using old-school techniques.
 

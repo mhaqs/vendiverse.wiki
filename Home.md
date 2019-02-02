@@ -2,7 +2,7 @@
 
 Vendiverse is an open-source Vending Machine Controller project. It is customizable to be used in all vending purposes such as snack vending and beverage vending machines. Despite its powerful functionalities, it can be build using parts that can be easily found on electronic hobbies stores such as SparkFun. Vendiverse utilizes Orange PI Zero as the CPU and SoC and Atmega AVRs for peripheral control. Total cost of Vendiverse VMC does not exceed 30 USD.
 
-If you are interested in making a board, you can go to** [Making a Vendiverse VMC Board](Assembling-the-VMC.md)**. If you have made or obtained a board, you can go to **[Programming a Vendiverse Board](Programming-the-VMC.md) **to start.
+If you are interested in making a board, you can go to** [Making a Vendiverse VMC Board](https://github.com/mhaqs/vendiverse/wiki/Assembling-the-VMC)**. If you have made or obtained a board, you can go to **[Programming a Vendiverse Board](https://github.com/mhaqs/vendiverse/wiki/Programming-the-VMC) **to start.
 
 Vendiverse provides both open-source harware and software required to build a fully functional vending machine from scratch. Functionalities are listed below but not limited to these:
 
