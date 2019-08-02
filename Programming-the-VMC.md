@@ -22,7 +22,7 @@ If you want to install all libraries required for Vendiverse by yourself, you ca
 
 If you don't want to spend time creating Linux environment for Vendiverse and quickly start using it, download the image below.
 
-[Vendiverse Armbian Image Download](http://eliverse.com/downloads/vendiverse/software/OS/armbian_525_vendiverse_09.rar)
+[Vendiverse Armbian Image Download](https://drive.google.com/open?id=1o8s5U-LpH1zU_-1j4Rewi5ocvwnKUFo4)
 
 ### Copying Image to Micro-SD Card
 
